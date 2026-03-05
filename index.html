@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EMRE DEMİR - Profesyonel Web & Müzik</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    scroll-behavior: smooth;
+    background-color: #111;
+    color: #fff;
+  }
+  header {
+    background-color: #222;
+    padding: 20px 0;
+    text-align: center;
+    position: sticky;
+    top: 0;
+  }
+  header h1 {
+    color: #f00;
+    margin: 0;
+  }
+  nav a {
+    color: #f00;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  nav a:hover {
+    text-decoration: underline;
+  }
+  section {
+    padding: 60px 20px;
+    max-width: 800px;
+    margin: auto;
+  }
+  section h2 {
+    color: #f00;
+    margin-top: 0;
+    font-size: 28px;
+  }
+  .skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  .skill {
+    background-color: #222;
+    padding: 20px;
+    flex: 1 1 250px;
+    border-radius: 8px;
+  }
+  input, textarea, button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 5px;
+  }
+  button {
+    background-color: #f00;
+    color: #fff;
+    cursor: pointer;
+    font-weight: bold;
+  }
+  button:hover {
+    opacity: 0.8;
+  }
+</style>
+</head>
+<body>
+
+<!-- Menü -->
+<header>
+  <h1>EMRE DEMİR</h1>
+  <nav>
+    <a href="#hakkimda">Hakkımda</a>
+    <a href="#beceriler">Beceriler</a>
+    <a href="#iletisim">İletişim</a>
+  </nav>
+</header>
+
+<!-- Hakkımda Bölümü -->
+<section id="hakkimda">
+  <h2>Hakkımda</h2>
+  <p>Merhaba, ben Emre. Web tasarımı ve müzik prodüksiyon konularında yetenekliyim. İşbirliklerine ve projelere açığım.</p>
+</section>
+
+<!-- Beceriler / Hizmetler Bölümü -->
+<section id="beceriler">
+  <h2>Becerilerim / Hizmetler</h2>
+  <div class="skills">
+    <div class="skill">
+      <h3>Web Tasarım</h3>
+      <p>HTML, CSS kullanarak profesyonel ve responsive web sayfaları tasarlayabilirim.</p>
+    </div>
+    <div class="skill">
+      <h3>Müzik Prodüksiyon</h3>
+      <p>FL Studio ile rap beat ve melodiler üretebilirim.</p>
+    </div>
+  </div>
+</section>
+
+<!-- İletişim Bölümü -->
+<section id="iletisim">
+  <h2>İletişim</h2>
+  <form onsubmit="alert('Mesajınız alındı!'); return false;">
+    <input type="text" placeholder="Adınız" required>
+    <input type="email" placeholder="Emailiniz" required>
+    <textarea placeholder="Mesajınız" rows="4" required></textarea>
+    <button type="submit">Gönder</button>
+  </form>
+  <p style="margin-top:10px;">Email: emredemir0901@icloud.com</p>
+  <p>Instagram: emre.demir0901</p>
+</section>
+
+</body>
+</html>
